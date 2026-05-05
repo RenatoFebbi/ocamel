@@ -1,0 +1,6 @@
+Why Mastermind? It hits exactly the CS3110 ch. 1–2 sweet spot. The scoring logic (count_blacks / count_whites) is genuinely tricky — getting it right requires you to think carefully about list traversal and avoiding double-counting, which is great recursion practice. The color variant type gives you a real reason to use ADTs and exhaustive pattern matching rather than just strings.
+A few tips before you start:
+The scoring logic in milestone 2 is where most people get stuck. Black pegs (exact matches) and white pegs (color present but wrong position) need to be computed carefully — whites are not just total color overlap minus blacks. Work through a few examples by hand first.
+Use dune to set up your project — it's the standard build tool and CS3110 uses it. Running dune init proj mastermind gets you going immediately.
+Test your score_guess function in utop before building the game loop. If scoring is wrong, everything else breaks in confusing ways.
+A concrete first step: open a file, define the color type, and write color_to_string in the REPL. You'll be playing the game by end of day 1.

@@ -1,0 +1,4 @@
+(executable
+ (public_name autoDune)
+ (name main)
+ (libraries autoDune))

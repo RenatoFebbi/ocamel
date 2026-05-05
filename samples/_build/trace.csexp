@@ -1,0 +1,157 @@
+(6:config4:init19:1778006722829830541(7:version6:3.22.2)(9:build_dir6:_build)(4:argv(4:dune5:build))(3:env(15:SHELL=/bin/bash140:CAML_LD_LIBRARY_PATH=/home/rfebb/.opam/default/lib/stublibs:/home/rfebb/.opam/default/lib/ocaml/stublibs:/home/rfebb/.opam/default/lib/ocaml58:OCAML_TOPLEVEL_PATH=/home/rfebb/.opam/default/lib/toplevel19:COLORTERM=truecolor23:WSL2_GUI_APPS_ENABLED=128:TERM_PROGRAM_VERSION=1.118.122:WSL_DISTRO_NAME=Ubuntu47:WT_SESSION=7c6e922e-8ece-4425-bfd5-57ca12d123819:NAME=Code60:OCAMLTOP_INCLUDE_PATH=/home/rfebb/.opam/default/lib/toplevel45:PWD=/mnt/c/Users/rfebb/Desktop/ocamel/samples67:NIX_PROFILES=/nix/var/nix/profiles/default /home/rfebb/.nix-profile13:LOGNAME=rfebb73:MANPATH=/home/rfebb/.nix-profile/share/man::/home/rfebb/.opam/default/man100:VSCODE_GIT_ASKPASS_NODE=/home/rfebb/.vscode-server/bin/034f571df509819cc10b0c8129f66ef77a542f0e/node44:OPAM_SWITCH_PREFIX=/home/rfebb/.opam/default16:HOME=/home/rfebb12:LANG=C.UTF-833:WSL_INTEROP=/run/WSL/2484_interop1816:LS_COLORS=rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:25:WAYLAND_DISPLAY=wayland-052:NIX_SSL_CERT_FILE=/etc/ssl/certs/ca-certificates.crt114:GIT_ASKPASS=/home/rfebb/.vscode-server/bin/034f571df509819cc10b0c8129f66ef77a542f0e/extensions/git/dist/askpass.sh30:VSCODE_GIT_ASKPASS_EXTRA_ARGS=34:VSCODE_PYTHON_AUTOACTIVATE_GUARD=133:LESSCLOSE=/usr/bin/lesspipe %s %s19:TERM=xterm-256color31:LESSOPEN=| /usr/bin/lesspipe %s10:USER=rfebb63:VSCODE_GIT_IPC_HANDLE=/run/user/1000/vscode-git-dfd8fdd4f0.sock10:DISPLAY=:07:SHLVL=231:XDG_RUNTIME_DIR=/run/user/1000/46:DEBUGINFOD_URLS=https://debuginfod.ubuntu.com 55:WSLENV=ELECTRON_RUN_AS_NODE/w:WT_SESSION:WT_PROFILE_ID:131:VSCODE_GIT_ASKPASS_MAIN=/home/rfebb/.vscode-server/bin/034f571df509819cc10b0c8129f66ef77a542f0e/extensions/git/dist/askpass-main.js131:XDG_DATA_DIRS=/usr/local/share:/usr/share:/var/lib/snapd/desktop:/home/rfebb/.nix-profile/share:/nix/var/nix/profiles/default/share1839:PATH=/home/rfebb/.opam/default/bin:/home/rfebb/.local/bin:/home/rfebb/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/rfebb/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/rfebb/.vscode-server/bin/034f571df509819cc10b0c8129f66ef77a542f0e/bin/remote-cli:/home/rfebb/.nix-profile/bin:/home/rfebb/.local/bin:/home/rfebb/.local/bin:/home/rfebb/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Python314/Scripts/:/mnt/c/Python314/:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.6/bin:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.6/libnvvp:/mnt/c/Program Files/Eclipse Adoptium/jdk-21.0.7.6-hotspot/bin:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/NVIDIA Corporation/Nsight Compute 2024.3.2/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR:/mnt/c/Program Files/Calibre2/:/mnt/c/Program Files/WorldPainter:/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/:/mnt/c/Program Files/nodejs/:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Program Files/Git/cmd:/mnt/c/Users/rfebb/AppData/Local/Programs/Python/Launcher/:/mnt/c/Users/rfebb/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/rfebb/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/rfebb/AppData/Local/Programs/Obsidian:/mnt/c/Users/rfebb/AppData/Roaming/npm:/mnt/c/Users/rfebb/AppData/Local/Programs/cursor/resources/app/bin:/mnt/c/Users/rfebb/AppData/Local/Microsoft/WindowsApps:/snap/bin53:DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus20:OPAMNOENVNOTICE=true15:HOSTTYPE=x86_6439:PULSE_SERVER=unix:/mnt/wslg/PulseServer52:WT_PROFILE_ID={61c54bbd-c2c6-5271-96e7-009a87ff44bf}40:OLDPWD=/mnt/c/Users/rfebb/Desktop/ocamel80:OPAM_LAST_ENV=/home/rfebb/.opam/.last-env/env-a03da01a6332263e1a47c86e05cfb351-019:TERM_PROGRAM=vscode87:VSCODE_IPC_HOOK_CLI=/run/user/1000/vscode-ipc-0d329011-5e3b-428e-bf73-865ac4eecd79.sock36:_=/home/rfebb/.opam/default/bin/dune))(4:root41:/mnt/c/Users/rfebb/Desktop/ocamel/samples)(3:pid5:44266)(11:initial_cwd41:/mnt/c/Users/rfebb/Desktop/ocamel/samples)(5:start19:1778006722805592951))(3:log4:info19:1778006722830073542(7:message10:ocamlparam)(10:OCAMLPARAM5:unset))(6:thread12:spawn_thread19:1778006722830465444(4:name7:console))(3:log4:info19:1778006722830905245(7:message20:Shared cache enabled)(13:cache_enabled25:Enabled_except_user_rules))(3:log4:info19:1778006722831119846(7:message21:Shared cache location)(8:root_dir26:/home/rfebb/.cache/dune/db))(3:log4:info19:1778006722831288447(7:message14:Workspace root)(4:root41:/mnt/c/Users/rfebb/Desktop/ocamel/samples))(3:log4:info19:1778006722833323254(7:message25:Auto-detected concurrency)(11:concurrency2:12))(6:thread12:spawn_thread19:1778006722833591955(4:name14:signal-watcher))(7:process15:signal_received19:1778006722833942056(6:signal4:CHLD))(10:persistent2:db(19:17780067228345440597:1638606)(4:path17:_build/.digest-db)(6:module9:DIGEST-DB)(9:operation4:load))(3:log4:info19:1778006722847074205(7:message12:Dune context)(7:context((4:name7:default)(4:kind7:default)(7:profile3:Dev)(6:merlin4:true)(14:fdo_target_exe())(9:build_dir(12:In_build_dir7:default))(15:instrument_with()))))(5:rules9:Dune load(19:17780067228472859064:1500)(3:dir1:.))(5:build7:targets19:1778006722847733508(7:aliases(((3:dir1:.)(4:name7:default)(9:recursive5:false)(8:contexts(7:default))))))(7:process5:start19:1778006722854550733(12:process_args(7:-config))(3:pid5:44271)(10:categories())(6:queued4:2400)(4:prog40:/home/rfebb/.opam/default/bin/ocamlc.opt)(3:dir1:.))(7:process15:signal_received19:1778006722885581148(6:signal4:CHLD))(7:process6:finish(19:17780067228545507338:31424016)(12:process_args(7:-config))(3:pid5:44271)(10:categories())(4:prog40:/home/rfebb/.opam/default/bin/ocamlc.opt)(3:dir1:.)(4:exit1:0)(6:rusage((13:user_cpu_time1:0)(15:system_cpu_time8:11938000)(6:maxrss5:26752)(6:minflt4:1199)(6:majflt3:108)(7:inblock5:20368)(7:oublock1:8)(5:nvcsw2:66)(6:nivcsw1:0))))(10:persistent2:db(19:17780067228904528667:2942611)(4:path10:_build/.db)(6:module14:INCREMENTAL-DB)(9:operation4:load))(7:process5:start19:1778006722945902371(12:process_args(8:-modules5:-impl10:options.ml))(3:pid5:44272)(10:categories())(6:queued4:1900)(4:prog42:/home/rfebb/.opam/default/bin/ocamldep.opt)(3:dir14:_build/default)(12:target_files(55:_build/default/.options.eobjs/dune__exe__Options.impl.d)))(7:process15:signal_received19:1778006722983221609(6:signal4:CHLD))(7:process6:finish(19:17780067229459023718:46146871)(12:process_args(8:-modules5:-impl10:options.ml))(3:pid5:44272)(10:categories())(4:prog42:/home/rfebb/.opam/default/bin/ocamldep.opt)(3:dir14:_build/default)(4:exit1:0)(12:target_files(55:_build/default/.options.eobjs/dune__exe__Options.impl.d))(6:rusage((13:user_cpu_time1:0)(15:system_cpu_time8:11959000)(6:maxrss5:27136)(6:minflt4:1157)(6:majflt3:108)(7:inblock5:20184)(7:oublock1:0)(5:nvcsw3:101)(6:nivcsw1:0))))(7:process5:start19:1778006723034469697(12:process_args(2:-w45:@1..3@5..28@30..39@43@46..47@49..57@61..62-4016:-strict-sequence15:-strict-formats12:-short-paths10:-keep-locs2:-g2:-I19:.options.eobjs/byte2:-I21:.options.eobjs/native9:-cmi-file42:.options.eobjs/byte/dune__exe__Records.cmi14:-no-alias-deps7:-opaque5:-open9:Dune__exe2:-o44:.options.eobjs/native/dune__exe__Records.cmx2:-c5:-impl10:records.ml))(3:pid5:44273)(10:categories())(6:queued4:1900)(4:prog42:/home/rfebb/.opam/default/bin/ocamlopt.opt)(3:dir14:_build/default)(12:target_files(59:_build/default/.options.eobjs/native/dune__exe__Records.cmx57:_build/default/.options.eobjs/native/dune__exe__Records.o)))(7:process5:start19:1778006723056843978(12:process_args(2:-w45:@1..3@5..28@30..39@43@46..47@49..57@61..62-4016:-strict-sequence15:-strict-formats12:-short-paths10:-keep-locs2:-g2:-I19:.options.eobjs/byte2:-I21:.options.eobjs/native9:-cmi-file41:.options.eobjs/byte/dune__exe__Tuples.cmi14:-no-alias-deps7:-opaque5:-open9:Dune__exe2:-o43:.options.eobjs/native/dune__exe__Tuples.cmx2:-c5:-impl9:tuples.ml))(3:pid5:44274)(10:categories())(6:queued4:1800)(4:prog42:/home/rfebb/.opam/default/bin/ocamlopt.opt)(3:dir14:_build/default)(12:target_files(58:_build/default/.options.eobjs/native/dune__exe__Tuples.cmx56:_build/default/.options.eobjs/native/dune__exe__Tuples.o)))(7:process5:start19:1778006723076410749(12:process_args(2:-w45:@1..3@5..28@30..39@43@46..47@49..57@61..62-4016:-strict-sequence15:-strict-formats12:-short-paths10:-keep-locs2:-g2:-I19:.options.eobjs/byte2:-I21:.options.eobjs/native9:-cmi-file42:.options.eobjs/byte/dune__exe__Variant.cmi14:-no-alias-deps7:-opaque5:-open9:Dune__exe2:-o44:.options.eobjs/native/dune__exe__Variant.cmx2:-c5:-impl10:variant.ml))(3:pid5:44275)(10:categories())(6:queued4:2500)(4:prog42:/home/rfebb/.opam/default/bin/ocamlopt.opt)(3:dir14:_build/default)(12:target_files(59:_build/default/.options.eobjs/native/dune__exe__Variant.cmx57:_build/default/.options.eobjs/native/dune__exe__Variant.o)))(7:process5:start19:1778006723090922501(12:process_args(2:-w45:@1..3@5..28@30..39@43@46..47@49..57@61..62-4016:-strict-sequence15:-strict-formats12:-short-paths10:-keep-locs2:-g2:-I19:.options.eobjs/byte2:-I21:.options.eobjs/native9:-cmi-file42:.options.eobjs/byte/dune__exe__Options.cmi14:-no-alias-deps7:-opaque5:-open9:Dune__exe2:-o44:.options.eobjs/native/dune__exe__Options.cmx2:-c5:-impl10:options.ml))(3:pid5:44276)(10:categories())(6:queued4:2000)(4:prog42:/home/rfebb/.opam/default/bin/ocamlopt.opt)(3:dir14:_build/default)(12:target_files(59:_build/default/.options.eobjs/native/dune__exe__Options.cmx57:_build/default/.options.eobjs/native/dune__exe__Options.o)))(7:process15:signal_received19:1778006723120911710(6:signal4:CHLD))(7:process6:finish(19:17780067230909225018:30621911)(12:process_args(2:-w45:@1..3@5..28@30..39@43@46..47@49..57@61..62-4016:-strict-sequence15:-strict-formats12:-short-paths10:-keep-locs2:-g2:-I19:.options.eobjs/byte2:-I21:.options.eobjs/native9:-cmi-file42:.options.eobjs/byte/dune__exe__Options.cmi14:-no-alias-deps7:-opaque5:-open9:Dune__exe2:-o44:.options.eobjs/native/dune__exe__Options.cmx2:-c5:-impl10:options.ml))(3:pid5:44276)(10:categories())(4:prog42:/home/rfebb/.opam/default/bin/ocamlopt.opt)(3:dir14:_build/default)(4:exit1:2)(5:error18:exited with code 2)(12:target_files(59:_build/default/.options.eobjs/native/dune__exe__Options.cmx57:_build/default/.options.eobjs/native/dune__exe__Options.o))(6:stderr150:[1mFile "options.ml", line 23, characters 12-13[0m:
+23 |       match z with
+                 [1;31m^[0m
+[1;31mError[0m: Unbound value [1mz[0m
+)(6:rusage((13:user_cpu_time7:9933000)(15:system_cpu_time7:4831000)(6:maxrss5:27264)(6:minflt4:2295)(6:majflt1:0)(7:inblock1:8)(7:oublock1:8)(5:nvcsw2:60)(6:nivcsw1:1))))(11:diagnostics4:user19:1778006723122119114(3:exn124:File "options.ml", line 23, characters 12-13:
+23 |       match z with
+                 ^
+Error: Unbound value z
+[ <opaque> ])(4:memo((12:execute-rule((2:id2:32)(4:info(14:From_dune_file((9:pos_fname4:dune)(5:start((8:pos_lnum1:1)(7:pos_bol1:0)(8:pos_cnum1:0)))(4:stop((8:pos_lnum1:2)(7:pos_bol2:13)(8:pos_cnum2:53))))))))(9:<unnamed>())(10:build-file(12:In_build_dir52:default/.options.eobjs/native/dune__exe__Options.cmx))(9:Rule.make())(15:Rule.set_action())(12:execute-rule((2:id2:38)(4:info(14:From_dune_file((9:pos_fname4:dune)(5:start((8:pos_lnum1:2)(7:pos_bol2:13)(8:pos_cnum2:21)))(4:stop((8:pos_lnum1:2)(7:pos_bol2:13)(8:pos_cnum2:28))))))))(9:<unnamed>())(10:build-file(12:In_build_dir19:default/options.exe))(19:build_file_selector((3:dir(12:In_build_dir7:default))(9:predicate4:True)(20:only_generated_files4:true)))(9:<unnamed>())(11:build-alias((3:dir(12:In_build_dir7:default))(4:name3:all)))(9:<unnamed>())(11:build-alias((3:dir(12:In_build_dir7:default))(4:name7:default)))(8:toplevel())))(9:backtrace1671:Raised at Dune_engine__Process.Handle_exit_status.fail in file "dune_engine__Process.ml", lines 596-604, characters 4-24
+Called from Dune_engine__Process.run_internal.(fun) in file "dune_engine__Process.ml", lines 1141-1150, characters 10-66
+Called from Fiber__Core.O.(>>|).(fun) in file "fiber__Core.ml", line 258, characters 36-41
+Called from Fiber__Scheduler.exec in file "fiber__Scheduler.ml", line 77, characters 8-11
+Re-raised at Stdune__Exn.raise_with_backtrace in file "stdune__Exn.ml" (inlined), line 39, characters 27-56
+Called from Stdune__Exn_with_backtrace.reraise in file "stdune__Exn_with_backtrace.ml", line 21, characters 33-71
+Called from Fiber__Scheduler.exec in file "fiber__Scheduler.ml", line 77, characters 8-11
+Re-raised at Stdune__Exn.raise_with_backtrace in file "stdune__Exn.ml" (inlined), line 39, characters 27-56
+Called from Stdune__Exn_with_backtrace.reraise in file "stdune__Exn_with_backtrace.ml", line 21, characters 33-71
+Called from Fiber__Scheduler.exec in file "fiber__Scheduler.ml", line 77, characters 8-11
+Re-raised at Stdune__Exn.raise_with_backtrace in file "stdune__Exn.ml" (inlined), line 39, characters 27-56
+Called from Stdune__Exn_with_backtrace.reraise in file "stdune__Exn_with_backtrace.ml", line 21, characters 33-71
+Called from Fiber__Scheduler.exec in file "fiber__Scheduler.ml", line 77, characters 8-11
+Re-raised at Stdune__Exn.raise_with_backtrace in file "stdune__Exn.ml" (inlined), line 39, characters 27-56
+Called from Stdune__Exn_with_backtrace.reraise in file "stdune__Exn_with_backtrace.ml", line 21, characters 33-71
+Called from Fiber__Scheduler.exec in file "fiber__Scheduler.ml", line 77, characters 8-11
+))(7:process15:signal_received19:1778006723137559570(6:signal4:CHLD))(7:process6:finish(19:17780067230344696979:103318874)(12:process_args(2:-w45:@1..3@5..28@30..39@43@46..47@49..57@61..62-4016:-strict-sequence15:-strict-formats12:-short-paths10:-keep-locs2:-g2:-I19:.options.eobjs/byte2:-I21:.options.eobjs/native9:-cmi-file42:.options.eobjs/byte/dune__exe__Records.cmi14:-no-alias-deps7:-opaque5:-open9:Dune__exe2:-o44:.options.eobjs/native/dune__exe__Records.cmx2:-c5:-impl10:records.ml))(3:pid5:44273)(10:categories())(4:prog42:/home/rfebb/.opam/default/bin/ocamlopt.opt)(3:dir14:_build/default)(4:exit1:2)(5:error18:exited with code 2)(12:target_files(59:_build/default/.options.eobjs/native/dune__exe__Records.cmx57:_build/default/.options.eobjs/native/dune__exe__Records.o))(6:stderr173:[1mFile "records.ml", line 8, characters 7-10[0m:
+8 |    let rgb = {
+           [1;31m^^^[0m
+[1;31mError[0m (warning 32 [unused-value-declaration]): unused value rgb.
+)(6:rusage((13:user_cpu_time8:24873000)(15:system_cpu_time7:9082000)(6:maxrss5:27264)(6:minflt4:2507)(6:majflt3:159)(7:inblock5:22448)(7:oublock2:16)(5:nvcsw3:246)(6:nivcsw1:1))))(11:diagnostics4:user19:1778006723138158872(3:exn155:File "records.ml", line 8, characters 7-10:
+8 |    let rgb = {
+           ^^^
+Error (warning 32 [unused-value-declaration]): unused value rgb.
+[ <opaque> ])(4:memo((12:execute-rule((2:id2:29)(4:info(14:From_dune_file((9:pos_fname4:dune)(5:start((8:pos_lnum1:1)(7:pos_bol1:0)(8:pos_cnum1:0)))(4:stop((8:pos_lnum1:2)(7:pos_bol2:13)(8:pos_cnum2:53))))))))(9:<unnamed>())(10:build-file(12:In_build_dir52:default/.options.eobjs/native/dune__exe__Records.cmx))(9:Rule.make())(15:Rule.set_action())(12:execute-rule((2:id2:39)(4:info(14:From_dune_file((9:pos_fname4:dune)(5:start((8:pos_lnum1:2)(7:pos_bol2:13)(8:pos_cnum2:29)))(4:stop((8:pos_lnum1:2)(7:pos_bol2:13)(8:pos_cnum2:36))))))))(9:<unnamed>())(10:build-file(12:In_build_dir19:default/records.exe))(19:build_file_selector((3:dir(12:In_build_dir7:default))(9:predicate4:True)(20:only_generated_files4:true)))(9:<unnamed>())(11:build-alias((3:dir(12:In_build_dir7:default))(4:name3:all)))(9:<unnamed>())(11:build-alias((3:dir(12:In_build_dir7:default))(4:name7:default)))(8:toplevel())))(9:backtrace1671:Raised at Dune_engine__Process.Handle_exit_status.fail in file "dune_engine__Process.ml", lines 596-604, characters 4-24
+Called from Dune_engine__Process.run_internal.(fun) in file "dune_engine__Process.ml", lines 1141-1150, characters 10-66
+Called from Fiber__Core.O.(>>|).(fun) in file "fiber__Core.ml", line 258, characters 36-41
+Called from Fiber__Scheduler.exec in file "fiber__Scheduler.ml", line 77, characters 8-11
+Re-raised at Stdune__Exn.raise_with_backtrace in file "stdune__Exn.ml" (inlined), line 39, characters 27-56
+Called from Stdune__Exn_with_backtrace.reraise in file "stdune__Exn_with_backtrace.ml", line 21, characters 33-71
+Called from Fiber__Scheduler.exec in file "fiber__Scheduler.ml", line 77, characters 8-11
+Re-raised at Stdune__Exn.raise_with_backtrace in file "stdune__Exn.ml" (inlined), line 39, characters 27-56
+Called from Stdune__Exn_with_backtrace.reraise in file "stdune__Exn_with_backtrace.ml", line 21, characters 33-71
+Called from Fiber__Scheduler.exec in file "fiber__Scheduler.ml", line 77, characters 8-11
+Re-raised at Stdune__Exn.raise_with_backtrace in file "stdune__Exn.ml" (inlined), line 39, characters 27-56
+Called from Stdune__Exn_with_backtrace.reraise in file "stdune__Exn_with_backtrace.ml", line 21, characters 33-71
+Called from Fiber__Scheduler.exec in file "fiber__Scheduler.ml", line 77, characters 8-11
+Re-raised at Stdune__Exn.raise_with_backtrace in file "stdune__Exn.ml" (inlined), line 39, characters 27-56
+Called from Stdune__Exn_with_backtrace.reraise in file "stdune__Exn_with_backtrace.ml", line 21, characters 33-71
+Called from Fiber__Scheduler.exec in file "fiber__Scheduler.ml", line 77, characters 8-11
+))(7:process15:signal_received19:1778006723142000886(6:signal4:CHLD))(7:process6:finish(19:17780067230568439788:85410409)(12:process_args(2:-w45:@1..3@5..28@30..39@43@46..47@49..57@61..62-4016:-strict-sequence15:-strict-formats12:-short-paths10:-keep-locs2:-g2:-I19:.options.eobjs/byte2:-I21:.options.eobjs/native9:-cmi-file41:.options.eobjs/byte/dune__exe__Tuples.cmi14:-no-alias-deps7:-opaque5:-open9:Dune__exe2:-o43:.options.eobjs/native/dune__exe__Tuples.cmx2:-c5:-impl9:tuples.ml))(3:pid5:44274)(10:categories())(4:prog42:/home/rfebb/.opam/default/bin/ocamlopt.opt)(3:dir14:_build/default)(4:exit1:2)(5:error18:exited with code 2)(12:target_files(58:_build/default/.options.eobjs/native/dune__exe__Tuples.cmx56:_build/default/.options.eobjs/native/dune__exe__Tuples.o))(6:stderr179:[1mFile "tuples.ml", line 5, characters 4-5[0m:
+5 | let t : time = (10, 30, "am")
+        [1;31m^[0m
+[1;31mError[0m (warning 32 [unused-value-declaration]): unused value t.
+)(6:rusage((13:user_cpu_time7:5062000)(15:system_cpu_time8:20894000)(6:maxrss5:27264)(6:minflt4:2566)(6:majflt2:74)(7:inblock4:7688)(7:oublock2:16)(5:nvcsw3:197)(6:nivcsw1:0))))(11:diagnostics4:user19:1778006723142642988(3:exn161:File "tuples.ml", line 5, characters 4-5:
+5 | let t : time = (10, 30, "am")
+        ^
+Error (warning 32 [unused-value-declaration]): unused value t.
+[ <opaque> ])(4:memo((12:execute-rule((2:id2:26)(4:info(14:From_dune_file((9:pos_fname4:dune)(5:start((8:pos_lnum1:1)(7:pos_bol1:0)(8:pos_cnum1:0)))(4:stop((8:pos_lnum1:2)(7:pos_bol2:13)(8:pos_cnum2:53))))))))(9:<unnamed>())(10:build-file(12:In_build_dir51:default/.options.eobjs/native/dune__exe__Tuples.cmx))(9:Rule.make())(15:Rule.set_action())(12:execute-rule((2:id2:40)(4:info(14:From_dune_file((9:pos_fname4:dune)(5:start((8:pos_lnum1:2)(7:pos_bol2:13)(8:pos_cnum2:37)))(4:stop((8:pos_lnum1:2)(7:pos_bol2:13)(8:pos_cnum2:43))))))))(9:<unnamed>())(10:build-file(12:In_build_dir18:default/tuples.exe))(19:build_file_selector((3:dir(12:In_build_dir7:default))(9:predicate4:True)(20:only_generated_files4:true)))(9:<unnamed>())(11:build-alias((3:dir(12:In_build_dir7:default))(4:name3:all)))(9:<unnamed>())(11:build-alias((3:dir(12:In_build_dir7:default))(4:name7:default)))(8:toplevel())))(9:backtrace1671:Raised at Dune_engine__Process.Handle_exit_status.fail in file "dune_engine__Process.ml", lines 596-604, characters 4-24
+Called from Dune_engine__Process.run_internal.(fun) in file "dune_engine__Process.ml", lines 1141-1150, characters 10-66
+Called from Fiber__Core.O.(>>|).(fun) in file "fiber__Core.ml", line 258, characters 36-41
+Called from Fiber__Scheduler.exec in file "fiber__Scheduler.ml", line 77, characters 8-11
+Re-raised at Stdune__Exn.raise_with_backtrace in file "stdune__Exn.ml" (inlined), line 39, characters 27-56
+Called from Stdune__Exn_with_backtrace.reraise in file "stdune__Exn_with_backtrace.ml", line 21, characters 33-71
+Called from Fiber__Scheduler.exec in file "fiber__Scheduler.ml", line 77, characters 8-11
+Re-raised at Stdune__Exn.raise_with_backtrace in file "stdune__Exn.ml" (inlined), line 39, characters 27-56
+Called from Stdune__Exn_with_backtrace.reraise in file "stdune__Exn_with_backtrace.ml", line 21, characters 33-71
+Called from Fiber__Scheduler.exec in file "fiber__Scheduler.ml", line 77, characters 8-11
+Re-raised at Stdune__Exn.raise_with_backtrace in file "stdune__Exn.ml" (inlined), line 39, characters 27-56
+Called from Stdune__Exn_with_backtrace.reraise in file "stdune__Exn_with_backtrace.ml", line 21, characters 33-71
+Called from Fiber__Scheduler.exec in file "fiber__Scheduler.ml", line 77, characters 8-11
+Re-raised at Stdune__Exn.raise_with_backtrace in file "stdune__Exn.ml" (inlined), line 39, characters 27-56
+Called from Stdune__Exn_with_backtrace.reraise in file "stdune__Exn_with_backtrace.ml", line 21, characters 33-71
+Called from Fiber__Scheduler.exec in file "fiber__Scheduler.ml", line 77, characters 8-11
+))(7:process15:signal_received19:1778006723144529495(6:signal4:CHLD))(7:process6:finish(19:17780067230764107498:68362247)(12:process_args(2:-w45:@1..3@5..28@30..39@43@46..47@49..57@61..62-4016:-strict-sequence15:-strict-formats12:-short-paths10:-keep-locs2:-g2:-I19:.options.eobjs/byte2:-I21:.options.eobjs/native9:-cmi-file42:.options.eobjs/byte/dune__exe__Variant.cmi14:-no-alias-deps7:-opaque5:-open9:Dune__exe2:-o44:.options.eobjs/native/dune__exe__Variant.cmx2:-c5:-impl10:variant.ml))(3:pid5:44275)(10:categories())(4:prog42:/home/rfebb/.opam/default/bin/ocamlopt.opt)(3:dir14:_build/default)(4:exit1:2)(5:error18:exited with code 2)(12:target_files(59:_build/default/.options.eobjs/native/dune__exe__Variant.cmx57:_build/default/.options.eobjs/native/dune__exe__Variant.o))(6:stderr1542:[1mFile "variant.ml", line 3, characters 17-24[0m:
+3 | type color = Red | Green | Blue    (* each option is a "constructor" , always Capital letter *)
+                     [1;31m^^^^^^^[0m
+[1;31mError[0m (warning 37 [unused-constructor]): unused constructor Green.
+
+[1mFile "variant.ml", line 3, characters 25-31[0m:
+3 | type color = Red | Green | Blue    (* each option is a "constructor" , always Capital letter *)
+                             [1;31m^^^^^^[0m
+[1;31mError[0m (warning 37 [unused-constructor]): unused constructor Blue.
+
+[1mFile "variant.ml", line 5, characters 4-5[0m:
+5 | let c : color = Red
+        [1;31m^[0m
+[1;31mError[0m (warning 32 [unused-value-declaration]): unused value c.
+
+[1mFile "variant.ml", line 26, characters 4-5[0m:
+26 | let a = area s    (* Circle 3.14  ->  ~31.17 *)
+         [1;31m^[0m
+[1;31mError[0m (warning 32 [unused-value-declaration]): unused value a.
+
+[1mFile "variant.ml", line 27, characters 4-5[0m:
+27 | let b = area r    (* Rectangle    ->  20.0   *)
+         [1;31m^[0m
+[1;31mError[0m (warning 32 [unused-value-declaration]): unused value b.
+
+[1mFile "variant.ml", line 41, characters 4-6[0m:
+41 | let r1 = safe_div 10 2    (* Ok 5               *)
+         [1;31m^^[0m
+[1;31mError[0m (warning 32 [unused-value-declaration]): unused value r1.
+
+[1mFile "variant.ml", line 42, characters 4-6[0m:
+42 | let r2 = safe_div 10 0    (* Err "division by zero" *)
+         [1;31m^^[0m
+[1;31mError[0m (warning 32 [unused-value-declaration]): unused value r2.
+)(6:rusage((13:user_cpu_time7:8716000)(15:system_cpu_time8:19313000)(6:maxrss5:27264)(6:minflt4:2795)(6:majflt1:3)(7:inblock2:88)(7:oublock2:32)(5:nvcsw3:162)(6:nivcsw1:0))))(11:diagnostics4:user19:1778006723145119297(3:exn1404:File "variant.ml", line 3, characters 17-24:
+3 | type color = Red | Green | Blue    (* each option is a "constructor" , always Capital letter *)
+                     ^^^^^^^
+Error (warning 37 [unused-constructor]): unused constructor Green.
+
+File "variant.ml", line 3, characters 25-31:
+3 | type color = Red | Green | Blue    (* each option is a "constructor" , always Capital letter *)
+                             ^^^^^^
+Error (warning 37 [unused-constructor]): unused constructor Blue.
+
+File "variant.ml", line 5, characters 4-5:
+5 | let c : color = Red
+        ^
+Error (warning 32 [unused-value-declaration]): unused value c.
+
+File "variant.ml", line 26, characters 4-5:
+26 | let a = area s    (* Circle 3.14  ->  ~31.17 *)
+         ^
+Error (warning 32 [unused-value-declaration]): unused value a.
+
+File "variant.ml", line 27, characters 4-5:
+27 | let b = area r    (* Rectangle    ->  20.0   *)
+         ^
+Error (warning 32 [unused-value-declaration]): unused value b.
+
+File "variant.ml", line 41, characters 4-6:
+41 | let r1 = safe_div 10 2    (* Ok 5               *)
+         ^^
+Error (warning 32 [unused-value-declaration]): unused value r1.
+
+File "variant.ml", line 42, characters 4-6:
+42 | let r2 = safe_div 10 0    (* Err "division by zero" *)
+         ^^
+Error (warning 32 [unused-value-declaration]): unused value r2.
+[ <opaque>; <opaque>; <opaque>; <opaque>; <opaque>; <opaque>; <opaque> ])(4:memo((12:execute-rule((2:id2:23)(4:info(14:From_dune_file((9:pos_fname4:dune)(5:start((8:pos_lnum1:1)(7:pos_bol1:0)(8:pos_cnum1:0)))(4:stop((8:pos_lnum1:2)(7:pos_bol2:13)(8:pos_cnum2:53))))))))(9:<unnamed>())(10:build-file(12:In_build_dir52:default/.options.eobjs/native/dune__exe__Variant.cmx))(9:Rule.make())(15:Rule.set_action())(12:execute-rule((2:id2:41)(4:info(14:From_dune_file((9:pos_fname4:dune)(5:start((8:pos_lnum1:2)(7:pos_bol2:13)(8:pos_cnum2:44)))(4:stop((8:pos_lnum1:2)(7:pos_bol2:13)(8:pos_cnum2:51))))))))(9:<unnamed>())(10:build-file(12:In_build_dir19:default/variant.exe))(19:build_file_selector((3:dir(12:In_build_dir7:default))(9:predicate4:True)(20:only_generated_files4:true)))(9:<unnamed>())(11:build-alias((3:dir(12:In_build_dir7:default))(4:name3:all)))(9:<unnamed>())(11:build-alias((3:dir(12:In_build_dir7:default))(4:name7:default)))(8:toplevel())))(9:backtrace1671:Raised at Dune_engine__Process.Handle_exit_status.fail in file "dune_engine__Process.ml", lines 596-604, characters 4-24
+Called from Dune_engine__Process.run_internal.(fun) in file "dune_engine__Process.ml", lines 1141-1150, characters 10-66
+Called from Fiber__Core.O.(>>|).(fun) in file "fiber__Core.ml", line 258, characters 36-41
+Called from Fiber__Scheduler.exec in file "fiber__Scheduler.ml", line 77, characters 8-11
+Re-raised at Stdune__Exn.raise_with_backtrace in file "stdune__Exn.ml" (inlined), line 39, characters 27-56
+Called from Stdune__Exn_with_backtrace.reraise in file "stdune__Exn_with_backtrace.ml", line 21, characters 33-71
+Called from Fiber__Scheduler.exec in file "fiber__Scheduler.ml", line 77, characters 8-11
+Re-raised at Stdune__Exn.raise_with_backtrace in file "stdune__Exn.ml" (inlined), line 39, characters 27-56
+Called from Stdune__Exn_with_backtrace.reraise in file "stdune__Exn_with_backtrace.ml", line 21, characters 33-71
+Called from Fiber__Scheduler.exec in file "fiber__Scheduler.ml", line 77, characters 8-11
+Re-raised at Stdune__Exn.raise_with_backtrace in file "stdune__Exn.ml" (inlined), line 39, characters 27-56
+Called from Stdune__Exn_with_backtrace.reraise in file "stdune__Exn_with_backtrace.ml", line 21, characters 33-71
+Called from Fiber__Scheduler.exec in file "fiber__Scheduler.ml", line 77, characters 8-11
+Re-raised at Stdune__Exn.raise_with_backtrace in file "stdune__Exn.ml" (inlined), line 39, characters 27-56
+Called from Stdune__Exn_with_backtrace.reraise in file "stdune__Exn_with_backtrace.ml", line 21, characters 33-71
+Called from Fiber__Scheduler.exec in file "fiber__Scheduler.ml", line 77, characters 8-11
+))(7:process15:signal_received19:1778006723146191201(6:signal4:USR1))(10:persistent2:db(19:17780067231534797287:2760810)(4:path17:_build/.digest-db)(6:module9:DIGEST-DB)(9:operation4:save))(10:persistent2:db(19:17780067231570011407:2450709)(4:path10:_build/.db)(6:module14:INCREMENTAL-DB)(9:operation4:save))(6:config4:exit19:1778006723159663250(2:gc((10:stack_size1:0)(10:heap_words6:386540)(14:top_heap_words6:386540)(11:minor_words8:1179285.)(11:major_words7:304832.)(14:promoted_words7:287070.)(11:compactions1:0)(17:major_collections1:3)(17:minor_collections1:6)))(2:io((10:files_read((5:count2:27)(4:time8:38913341)(5:bytes4:2163)))(13:files_written((5:count1:2)(4:time1:0)(5:bytes2:14)))(16:directories_read((5:count1:1)(4:time1:0)))))(6:digest((5:files((5:count1:3)(4:time7:3600212)(5:bytes1:0)))(6:values((5:count3:113)(4:time6:479701)(5:bytes5:23428))))))

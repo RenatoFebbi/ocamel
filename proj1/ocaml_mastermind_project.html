@@ -1,0 +1,97 @@
+
+<style>
+  .tag { display: inline-block; font-size: 12px; padding: 3px 10px; border-radius: 20px; margin: 2px; }
+  .milestone { background: var(--color-background-primary); border: 0.5px solid var(--color-border-tertiary); border-radius: var(--border-radius-lg); padding: 1rem 1.25rem; margin-bottom: 10px; }
+  .ms-header { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+  .ms-num { width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 500; flex-shrink: 0; }
+  .ms-title { font-size: 15px; font-weight: 500; color: var(--color-text-primary); }
+  .ms-time { font-size: 12px; color: var(--color-text-secondary); margin-left: auto; }
+  .task { font-size: 13px; color: var(--color-text-secondary); padding: 3px 0 3px 14px; border-left: 2px solid var(--color-border-tertiary); margin: 4px 0; line-height: 1.5; }
+  .concept-tag { background: #EAF3DE; color: #3B6D11; font-size: 11px; padding: 2px 8px; border-radius: 20px; display: inline-block; margin: 2px; }
+  .header-card { background: var(--color-background-secondary); border-radius: var(--border-radius-lg); padding: 1.25rem 1.5rem; margin-bottom: 1.5rem; }
+  .peg { width: 14px; height: 14px; border-radius: 50%; display: inline-block; margin: 0 2px; }
+  code { font-family: var(--font-mono); font-size: 12px; background: var(--color-background-secondary); padding: 1px 5px; border-radius: 4px; }
+</style>
+
+<div style="padding: 1rem 0;">
+
+  <div class="header-card">
+    <div style="display:flex; align-items:center; gap:10px; margin-bottom:8px;">
+      <span class="peg" style="background:#E24B4A;"></span>
+      <span class="peg" style="background:#378ADD;"></span>
+      <span class="peg" style="background:#639922;"></span>
+      <span class="peg" style="background:#EF9F27;"></span>
+      <span class="peg" style="background:#7F77DD;"></span>
+      <span style="font-size:18px; font-weight:500; color:var(--color-text-primary); margin-left:4px;">Mastermind in OCaml</span>
+    </div>
+    <p style="font-size:13px; color:var(--color-text-secondary); margin:0 0 10px;">Build a fully playable CLI version of the classic code-breaking game. The computer picks a secret 4-color code; the player has 10 guesses and gets feedback after each one.</p>
+    <div>
+      <span class="concept-tag">pattern matching</span>
+      <span class="concept-tag">recursion</span>
+      <span class="concept-tag">lists</span>
+      <span class="concept-tag">variants / ADTs</span>
+      <span class="concept-tag">higher-order functions</span>
+      <span class="concept-tag">I/O</span>
+    </div>
+  </div>
+
+  <div class="milestone">
+    <div class="ms-header">
+      <div class="ms-num" style="background:#E6F1FB; color:#185FA5;">1</div>
+      <span class="ms-title">Model the domain</span>
+      <span class="ms-time">~1 hr</span>
+    </div>
+    <div class="task">Define a <code>color</code> variant type with 6 colors (Red, Blue, Green, Yellow, Purple, Orange)</div>
+    <div class="task">Define a <code>code</code> type as a 4-tuple or list of colors</div>
+    <div class="task">Write a <code>color_to_string</code> function using pattern matching</div>
+    <div class="task">Write a <code>string_to_color</code> function that returns an <code>option</code></div>
+  </div>
+
+  <div class="milestone">
+    <div class="ms-header">
+      <div class="ms-num" style="background:#EAF3DE; color:#3B6D11;">2</div>
+      <span class="ms-title">Implement the scoring logic</span>
+      <span class="ms-time">~2 hrs</span>
+    </div>
+    <div class="task">Write <code>count_blacks</code> — exact position matches (black pegs)</div>
+    <div class="task">Write <code>count_whites</code> — right color, wrong position (white pegs)</div>
+    <div class="task">Write <code>score_guess : code -> code -> int * int</code> returning (blacks, whites)</div>
+    <div class="task">Test your scoring function with known inputs in the REPL — this is the trickiest part!</div>
+  </div>
+
+  <div class="milestone">
+    <div class="ms-header">
+      <div class="ms-num" style="background:#FAEEDA; color:#854F0B;">3</div>
+      <span class="ms-title">Build the game loop</span>
+      <span class="ms-time">~2 hrs</span>
+    </div>
+    <div class="task">Write a function to generate a random secret code using <code>Random.int</code></div>
+    <div class="task">Write <code>parse_guess : string -> code option</code> to read player input</div>
+    <div class="task">Write a recursive <code>play</code> function that loops until win or 10 guesses</div>
+    <div class="task">Print remaining guesses and score feedback after each round</div>
+  </div>
+
+  <div class="milestone">
+    <div class="ms-header">
+      <div class="ms-num" style="background:#EEEDFE; color:#534AB7;">4</div>
+      <span class="ms-title">Stretch goals</span>
+      <span class="ms-time">~1–2 hrs</span>
+    </div>
+    <div class="task">Show a history of all previous guesses and their scores each turn</div>
+    <div class="task">Add difficulty modes (3 colors / easy, 6 / normal, 8 / hard)</div>
+    <div class="task">Implement a <code>hint</code> command that eliminates one impossible color</div>
+    <div class="task">Write a naive auto-solver that picks valid guesses randomly</div>
+  </div>
+
+  <div style="background:var(--color-background-secondary); border-radius:var(--border-radius-md); padding:1rem 1.25rem; margin-top:1.5rem;">
+    <p style="font-size:13px; font-weight:500; color:var(--color-text-primary); margin:0 0 6px;">Recommended structure</p>
+    <p style="font-size:12px; color:var(--color-text-secondary); margin:0; font-family:var(--font-mono); line-height:1.9;">
+      mastermind/<br>
+      &nbsp;&nbsp;bin/main.ml &nbsp;&nbsp;&nbsp;← entry point, game loop<br>
+      &nbsp;&nbsp;lib/types.ml &nbsp;&nbsp;← color, code types<br>
+      &nbsp;&nbsp;lib/logic.ml &nbsp;&nbsp;← scoring, validation<br>
+      &nbsp;&nbsp;test/test.ml &nbsp;← OUnit tests for scoring
+    </p>
+  </div>
+
+</div>
